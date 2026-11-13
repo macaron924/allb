@@ -7568,5 +7568,160 @@
     "name": "クリエイターズコラボ-完璧の美学-",
     "archive-gen": null,
     "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [20, 9] }
+  },
+  "1515": {
+    "name": "サンセットリーパー",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [168] }
+  },
+  "1516": {
+    "name": "とーぜんの結果！",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [169, 177] }
+  },
+  "1517": {
+    "name": "苛烈に咲き誇る",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [177] }
+  },
+  "1518": {
+    "name": "ライバルで、ともだち",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [67, 19] }
+  },
+  "1519": {
+    "name": "フラワーショット",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [19] }
+  },
+  "1520": {
+    "name": "セイムスタンス",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [169] }
+  },
+  "1521": {
+    "name": "クリエイターズコラボ-私の、かわいい-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [13, 10] }
+  },
+  "1522": {
+    "name": "クリエイターズコラボ-たい焼きorトリート！-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [12, 11] }
+  },
+  "1523": {
+    "name": "リリィズファンタジーゼロ",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [22, 24, 171, 120, 57] }
+  },
+  "1524": {
+    "name": "僧侶VS格闘家",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [24, 57] }
+  },
+  "1525": {
+    "name": "RPGスキル『魔獣たちとの休息』",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [171] }
+  },
+  "1526": {
+    "name": "魔王の囁き",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [120, 22] }
+  },
+  "1527": {
+    "name": "いのりのしんでん-",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [57] }
+  },
+  "1528": {
+    "name": "クリエイターズコラボ-トリック100%-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [119, 27] }
+  },
+  "1529": {
+    "name": "クリエイターズコラボ-魔女の呪文は-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [54, 173] }
+  },
+  "1530": {
+    "name": "クリエイターズコラボ-まよなかすいーつ-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [167, 70] }
+  },
+  "1531": {
+    "name": "クリエイターズコラボ-お口に合えば-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [68, 167] }
+  },
+  "1532": {
+    "name": "クリエイターズコラボ-トリックスターズ-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [70, 18] }
+  },
+  "1533": {
+    "name": "クリエイターズコラボ-月夜に紛れて-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [5, 9] }
+  },
+  "1534": {
+    "name": "クリエイターズコラボ-GAO!!-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [69, 17] }
+  },
+  "1535": {
+    "name": "わたしたちのヒカリ",
+    "archive-gen": null,
+    "illustration": { "type": "静止画", "illustrator": "", "chara": [161, 178, 53, 99] }
+  },
+  "1536": {
+    "name": "戦線の華",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [3, 1] }
+  },
+  "1537": {
+    "name": "双閃",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [106, 2] }
+  },
+  "1538": {
+    "name": "メンテナンスタイム",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [9] }
+  },
+  "1539": {
+    "name": "知将たちの密談",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [105, 3] }
+  },
+  "1540": {
+    "name": "世界を変える瞳",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [4] }
+  },
+  "1541": {
+    "name": "また、ここから",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [7, 8] }
+  },
+  "1542": {
+    "name": "クリエイターズコラボ-かわいいに包まれて-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [72, 71] }
+  },
+  "1543": {
+    "name": "クリエイターズコラボ-夢見るまえのじかん-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [11, 74] }
+  },
+  "1544": {
+    "name": "クリエイターズコラボ-放課後アイドル-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [28, 25] }
+  },
+  "1545": {
+    "name": "クリエイターズコラボ-ひみつのワルツ-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [118, 21] }
   }
 }

@@ -158,7 +158,7 @@ function makeTable() {
     // th要素内にテキストを追加
     thId.textContent = "画像";
     thName.textContent = "メモリア名";
-    thGen.textContent = "ﾒﾓﾘｱ・ｱｰｶｲﾌﾞ GEN.";
+    thGen.textContent = "GEN.";
     thChara.textContent = "イラストキャラ";
     // th要素をtr要素の子要素に追加
     tr.appendChild(thId);
