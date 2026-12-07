@@ -1557,7 +1557,7 @@
   "312": {
     "name": "Emotional Memoria -癒しの露天風呂-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [14] }
+    "illustration": { "type": "エモーショナル", "illustrator": "", "chara": [14] }
   },
   "313": {
     "name": "不死身の刃",
@@ -1737,7 +1737,7 @@
   "348": {
     "name": "Emotional Memoria-お姉様の水難-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [2] }
+    "illustration": { "type": "エモーショナル", "illustrator": "", "chara": [2] }
   },
   "349": {
     "name": "ピュリファイ・ラプラス",
@@ -1812,7 +1812,7 @@
   "363": {
     "name": "Emotional Memoria-晴れときどきサンオイル-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [3] }
+    "illustration": { "type": "エモーショナル", "illustrator": "", "chara": [3] }
   },
   "364": {
     "name": "アンブッシュ",
@@ -2587,32 +2587,32 @@
   "518": {
     "name": "Ultimate Memoria -比類なき異能-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [26] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [26] }
   },
   "519": {
     "name": "Ultimate Memoria -フェノメノ-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [23] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [23] }
   },
   "520": {
     "name": "Ultimate Memoria -蒼き月、満ちる時-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [21] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [21] }
   },
   "521": {
     "name": "Ultimate Memoria -シリウス・ロア-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [24] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [24] }
   },
   "522": {
     "name": "Ultimate Memoria -縦横無尽、阻む者無し-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [29] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [29] }
   },
   "523": {
     "name": "Emotional Memoria -吐息の距離-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [15] }
+    "illustration": { "type": "エモーショナル", "illustrator": "", "chara": [15] }
   },
   "524": {
     "name": "ハルナストライク！！",
@@ -2852,7 +2852,7 @@
   "571": {
     "name": "Emotional Memoria -朝寝坊のススメ-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [12] }
+    "illustration": { "type": "エモーショナル", "illustrator": "", "chara": [12] }
   },
   "572": {
     "name": "天使の左手、堕天使の右手",
@@ -3137,7 +3137,7 @@
   "628": {
     "name": "Emotional Memoria -伝わる鼓動-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [16] }
+    "illustration": { "type": "エモーショナル", "illustrator": "", "chara": [16] }
   },
   "629": {
     "name": "勇気の拳",
@@ -3302,7 +3302,7 @@
   "661": {
     "name": "Emotional Memoria -楽しいを探して-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [35] }
+    "illustration": { "type": "エモーショナル", "illustrator": "", "chara": [35] }
   },
   "662": {
     "name": "クリエイターズコラボ-水着をお披露目-",
@@ -3347,27 +3347,27 @@
   "670": {
     "name": "Ultimate Memoria -ヴィルトシュバイン-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [28] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [28] }
   },
   "671": {
     "name": "Ultimate Memoria -終曲のタクト-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [27] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [27] }
   },
   "672": {
     "name": "Ultimate Memoria -幻奏乙女-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [25] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [25] }
   },
   "673": {
     "name": "Ultimate Memoria -無二なる二刀-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [53] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [53] }
   },
   "674": {
     "name": "Ultimate Memoria -双刃無双-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [22] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [22] }
   },
   "675": {
     "name": "くすみんサマー",
@@ -3537,7 +3537,7 @@
   "708": {
     "name": "Emotional Memoria -ねこさんこちら-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [69] }
+    "illustration": { "type": "エモーショナル", "illustrator": "", "chara": [69] }
   },
   "709": {
     "name": "誓いの剣閃",
@@ -3767,7 +3767,7 @@
   "754": {
     "name": "Emotional Memoria -箱入り神琳-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [7] }
+    "illustration": { "type": "エモーショナル", "illustrator": "", "chara": [7] }
   },
   "755": {
     "name": "流星のトリニティ",
@@ -3942,7 +3942,7 @@
   "789": {
     "name": "Emotional Memoria -見つめてシンパシー-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [71] }
+    "illustration": { "type": "エモーショナル", "illustrator": "", "chara": [71] }
   },
   "790": {
     "name": "アトラクティヴ・キャンドル",
@@ -3977,27 +3977,27 @@
   "796": {
     "name": "Ultimate Memoria -至宝の煌き-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [3] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [3] }
   },
   "797": {
     "name": "Ultimate Memoria -日輪背負う天使-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [57] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [57] }
   },
   "798": {
     "name": "Ultimate Memoria -閑雅なる氷帝-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [56] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [56] }
   },
   "799": {
     "name": "Ultimate Memoria -戦場の一番星-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [70] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [70] }
   },
   "800": {
     "name": "Ultimate Memoria -変幻自在のtrickster-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [73] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [73] }
   },
   "801": {
     "name": "クリエイターズコラボ-せんぱいのお花たち-",
@@ -4772,27 +4772,27 @@
   "955": {
     "name": "Ultimate Memoria -非道を穿つ弾丸-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [138] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [138] }
   },
   "956": {
     "name": "Ultimate Memoria -ファントム・ペイン-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [140] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [140] }
   },
   "957": {
     "name": "Ultimate Memoria -花影-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [115] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [115] }
   },
   "958": {
     "name": "Ultimate Memoria -闇晴らす魔術師-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [117] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [117] }
   },
   "959": {
     "name": "Ultimate Memoria -己が研鑽を放つ時-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [20] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [20] }
   },
   "960": {
     "name": "クリエイターズコラボ-ぷかぷかつきしー-",
@@ -5507,27 +5507,27 @@
   "1102": {
     "name": "Ultimate Memoria -光はここに-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [133] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [133] }
   },
   "1103": {
     "name": "Ultimate Memoria -轟-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [118] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [118] }
   },
   "1104": {
     "name": "Ultimate Memoria -刹那の一閃-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [119] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [119] }
   },
   "1105": {
     "name": "Ultimate Memoria -敵より啜るは-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [120] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [120] }
   },
   "1106": {
     "name": "Ultimate Memoria -独壇場-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [161] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [161] }
   },
   "1107": {
     "name": "engagement",
@@ -6097,27 +6097,27 @@
   "1220": {
     "name": "Ultimate Memoria -これが私の-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [16] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [16] }
   },
   "1221": {
     "name": "Ultimate Memoria -CONTROL-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [15] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [15] }
   },
   "1222": {
     "name": "Ultimate Memoria -解き放つ意志-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [10] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [10] }
   },
   "1223": {
     "name": "Ultimate Memoria -爆ぜる風-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [6] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [6] }
   },
   "1224": {
     "name": "Ultimate Memoria -誓いと想い-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [54] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [54] }
   },
   "1225": {
     "name": "交差する魔法",
@@ -6827,27 +6827,27 @@
   "1366": {
     "name": "Ultimate Memoria -激烈一閃-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [171] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [171] }
   },
   "1367": {
     "name": "Ultimate Memoria -ワンショットオーダー-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [99] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [99] }
   },
   "1368": {
     "name": "Ultimate Memoria -天花爛漫-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [98] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [98] }
   },
   "1369": {
     "name": "Ultimate Memoria -星が降りる時-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [105] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [105] }
   },
   "1370": {
     "name": "Ultimate Memoria -真ちゃんSP！-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [106] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [106] }
   },
   "1371": {
     "name": "クリエイターズコラボ-若葉ショコラティエ-",
@@ -7342,27 +7342,27 @@
   "1469": {
     "name": "Ultimate Memoria -透き通る切先-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [67] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [67] }
   },
   "1470": {
     "name": "Ultimate Memoria -嵐を纏う者-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [7] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [7] }
   },
   "1471": {
     "name": "Ultimate Memoria -覚悟の放射-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [8] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [8] }
   },
   "1472": {
     "name": "Ultimate Memoria -揺らぎ、束ねて-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [14] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [14] }
   },
   "1473": {
     "name": "Ultimate Memoria -開闢-",
     "archive-gen": null,
-    "illustration": { "type": "", "illustrator": "", "chara": [103] }
+    "illustration": { "type": "アルティメット", "illustrator": "", "chara": [103] }
   },
   "1474": {
     "name": "なつみず☆トレジャー",
@@ -7723,5 +7723,95 @@
     "name": "クリエイターズコラボ-ひみつのワルツ-",
     "archive-gen": null,
     "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [118, 21] }
+  },
+  "1546": {
+    "name": "バチバチ！",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [71, 176] }
+  },
+  "1547": {
+    "name": "ツインエンジン",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [103, 14] }
+  },
+  "1548": {
+    "name": "信頼を胸に",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [149] }
+  },
+  "1549": {
+    "name": "より良い未来のために",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [10, 149] }
+  },
+  "1550": {
+    "name": "補給はだいじ",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [73] }
+  },
+  "1551": {
+    "name": "クリエイターズコラボ-あなたにも内緒の-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [16, 15] }
+  },
+  "1552": {
+    "name": "クリエイターズコラボ-お目当てはこれ！-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [18, 16] }
+  },
+  "1553": {
+    "name": "クリエイターズコラボ-ぼくの最高のモデル-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [19, 18] }
+  },
+  "1554": {
+    "name": "クリエイターズコラボ-暖かな部屋で-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [23, 24] }
+  },
+  "1555": {
+    "name": "クリエイターズコラボ-秋の日暮に-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [17, 67] }
+  },
+  "1556": {
+    "name": "LIMINALITY",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [1, 2, 10, 15] }
+  },
+  "1557": {
+    "name": "二陣の切先",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [10, 71] }
+  },
+  "1558": {
+    "name": "私の帰る場所",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [15, 16] }
+  },
+  "1559": {
+    "name": "ここより彼方へ -side 夢結-",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [2, 6] }
+  },
+  "1560": {
+    "name": "ここより彼方へ -side 梅-",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [6, 5] }
+  },
+  "1561": {
+    "name": "ここより彼方へ -side 梨璃-",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [1, 2] }
+  },
+  "1562": {
+    "name": "クリエイターズコラボ-特別な聖夜-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [171, 57] }
+  },
+  "1563": {
+    "name": "クリエイターズコラボ-サンタのつとめ-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [54, 2] }
   }
 }
