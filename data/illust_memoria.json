@@ -7813,5 +7813,65 @@
     "name": "クリエイターズコラボ-サンタのつとめ-",
     "archive-gen": null,
     "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [54, 2] }
+  },
+  "1564": {
+    "name": "とっておきの聖夜",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [177, 169] }
+  },
+  "1565": {
+    "name": "ひなたにかけ出す",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [169, 69] }
+  },
+  "1566": {
+    "name": "聖夜にお届け",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [70] }
+  },
+  "1567": {
+    "name": "秘密のプレゼント交換",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [69, 177] }
+  },
+  "1568": {
+    "name": "ぬくもりイルミネーション",
+    "archive-gen": null,
+    "illustration": { "type": "", "illustrator": "", "chara": [168] }
+  },
+  "1569": {
+    "name": "クリエイターズコラボ-聖夜に舞って-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [170, 167] }
+  },
+  "1570": {
+    "name": "クリエイターズコラボ-ホーリーキャッツ-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [74, 72] }
+  },
+  "1571": {
+    "name": "クリエイターズコラボ-雪玉バトル！-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [12, 13] }
+  },
+  "1572": {
+    "name": "クリエイターズコラボ-ごほうび-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [13, 14] }
+  },
+  "1573": {
+    "name": "クリエイターズコラボ-ぬくもりを添えて-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [138, 14] }
+  },
+  "1574": {
+    "name": "クリエイターズコラボ-純白クリスマス-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [26, 119] }
+  },
+  "1575": {
+    "name": "クリエイターズコラボ-予想外の距離-",
+    "archive-gen": null,
+    "illustration": { "type": "クリエイターズコラボ", "illustrator": "", "chara": [21, 171] }
   }
 }
